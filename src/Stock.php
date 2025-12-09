@@ -25,7 +25,7 @@
                     
                 </ul>
                 <!-- Back Button -->
-                <a href="Home&Login.html" class="back-btn">← Log Out</a>
+                <a href="Home.html" class="back-btn">← Log Out</a>
             </div>
             <div class="content">
                 <h1>Stock Update</h1>

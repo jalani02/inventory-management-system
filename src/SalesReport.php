@@ -26,7 +26,7 @@
         </nav>
 
         <!-- Back Button -->
-        <a href="Home&Login.html" class="back-btn">← Log Out</a>
+        <a href="Home.html" class="back-btn">← Log Out</a>
     </div>
 
     <!-- Main Sales Report Section -->
